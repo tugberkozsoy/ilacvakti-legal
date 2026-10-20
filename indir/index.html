@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İlaç Vakti · iPhone için ilaç hatırlatıcı</title>
+<meta name="description" content="Bir eczacının geliştirdiği ilaç hatırlatıcı. Saatinde hatırlatır, anne-babanın ilaçlarını uzaktan takip edersin. 2 ilaca kadar ücretsiz.">
+<meta property="og:title" content="İlaç Vakti · İlacını bir daha unutma">
+<meta property="og:description" content="Bir eczacının geliştirdiği ilaç hatırlatıcı. Anne-babanın ilaçlarını uzaktan takip et.">
+<meta property="og:image" content="https://tugberkozsoy.github.io/ilacvakti-legal/indir/ikon.png">
+<meta name="theme-color" content="#004D40">
+<link rel="icon" href="ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#00796B;--teal2:#004D40;--mint:#E3F4F0;--sun:#FFD54F;--ink:#10302B;--muted:#47605B;--bg:#FBF7F0}
+*{box-sizing:border-box;margin:0}
+body{font-family:Poppins,-apple-system,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.hero{background:radial-gradient(120% 80% at 80% 0%,#0B8F7E 0%,var(--teal2) 70%);color:#fff;padding:28px 20px 0;overflow:hidden;position:relative}
+.marka{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+.marka img{width:44px;height:44px;border-radius:12px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.marka small{display:block;font-weight:500;font-size:13px;opacity:.8}
+h1{font-size:34px;line-height:1.12;letter-spacing:-.02em;margin:26px 0 10px;font-weight:800}
+h1 span{color:var(--sun)}
+.alt{font-size:16px;line-height:1.5;opacity:.92;font-weight:500;max-width:30em}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px 0 10px;background:#fff;color:var(--teal2);text-decoration:none;font-weight:700;font-size:18px;padding:16px 20px;border-radius:16px;box-shadow:0 10px 24px rgba(0,0,0,.25);max-width:420px}
+.cta svg{width:22px;height:22px;flex:none}
+.not{font-size:13px;opacity:.85;font-weight:500}
+.yildiz{color:var(--sun);letter-spacing:1px}
+.teller{display:flex;gap:14px;justify-content:center;margin-top:26px;transform:translateY(40px)}
+.tel{width:46%;max-width:210px;border-radius:30px;border:6px solid #0d1f1c;background:#0d1f1c;box-shadow:0 20px 40px rgba(0,0,0,.35);overflow:hidden}
+.tel img{display:block;width:100%;height:auto;border-radius:24px}
+.tel:nth-child(1){transform:rotate(-4deg)}
+.tel:nth-child(2){transform:rotate(4deg) translateY(18px)}
+main{padding:70px 20px 24px;max-width:560px;margin:0 auto}
+h2{font-size:22px;letter-spacing:-.01em;margin-bottom:14px;font-weight:700}
+.liste{display:grid;gap:12px}
+.madde{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:18px;padding:14px 16px;box-shadow:0 4px 14px rgba(0,77,64,.07)}
+.madde i{flex:none;font-style:normal;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--mint);font-size:20px}
+.madde b{display:block;font-size:16px;font-weight:600}
+.madde span{display:block;font-size:14px;color:var(--muted);line-height:1.45;margin-top:2px}
+.alt-cta{background:var(--teal2);color:#fff;border-radius:22px;padding:22px 18px;margin-top:22px;text-align:center}
+.alt-cta p{font-weight:600;font-size:17px}
+.alt-cta .cta{margin:14px auto 6px}
+footer{text-align:center;font-size:12px;color:var(--muted);padding:6px 20px 30px;line-height:1.7}
+@media (min-width:700px){.hero{padding:40px 40px 0}.hero-ic{max-width:560px;margin:0 auto}h1{font-size:44px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-ic">
+    <div class="marka"><img src="ikon.png" alt=""><div>İlaç Vakti<small>Bir eczacının geliştirdiği</small></div></div>
+    <h1>Annen ilacını içti mi?<br><span>Artık sormana gerek yok.</span></h1>
+    <p class="alt">Saatinde hatırlatır, dozu işaretlenince sana haber verir. Unutulursa seni uyarır.</p>
+    <a class="cta" href="https://apps.apple.com/tr/app/apple-store/id6756639485?pt=128380385&amp;ct=meta_ios&amp;mt=8">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.72-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.34-3.53zM14.18 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.69-.93 2.69.98.08 1.98-.5 2.59-1.23z"/></svg>
+      App Store'dan ücretsiz indir
+    </a>
+    <p class="not"><span class="yildiz">★★★★★</span> 4,7 · iPhone · Reklamsız · 2 ilaca kadar ücretsiz</p>
+    <div class="teller">
+      <div class="tel"><img src="1_ana.jpg" alt="İlaç Vakti ana ekran: günün ilaçları ve saatleri"></div>
+      <div class="tel"><img src="4_aile.jpg" alt="Aile takibi ekranı: annenin dozları"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h2>Neler yapar?</h2>
+  <div class="liste">
+    <div class="madde"><i>⏰</i><div><b>Saatinde hatırlatır</b><span>Hangi ilaç, kaç doz, aç mı tok mu: hepsi bildirimde yazar.</span></div></div>
+    <div class="madde"><i>👪</i><div><b>Anne-babanı uzaktan takip et</b><span>Dozunu işaretlediği an haberin olur, unutursa seni uyarır. Takip edilen kişi ücretsiz kullanır.</span></div></div>
+    <div class="madde"><i>✅</i><div><b>Uygulamayı açmadan "İçtim"</b><span>Bildirime basılı tut, "İçtim"e dokun; takvime işlenir.</span></div></div>
+    <div class="madde"><i>📋</i><div><b>İlaç raporu bitmeden haber verir</b><span>Kronik ilaç raporunun süresi dolmadan önce hatırlatır.</span></div></div>
+    <div class="madde"><i>🩺</i><div><b>Tansiyon ve şeker günlüğü</b><span>Ölçümünü yaz ya da sesle söyle; doktoruna PDF rapor gönder.</span></div></div>
+  </div>
+
+  <div class="alt-cta">
+    <p>Anne-babanın telefonuna da kur, içip içmediğini sen gör.</p>
+    <a class="cta" href="https://apps.apple.com/tr/app/apple-store/id6756639485?pt=128380385&amp;ct=meta_ios&amp;mt=8">App Store'dan ücretsiz indir</a>
+  </div>
+</main>
+
+<footer>
+  İlaç Vakti bir hatırlatma aracıdır; tıbbi tavsiye vermez. İlacının kullanımı için doktoruna ya da eczacına danış.<br>
+  <a href="/ilacvakti-legal/privacy-tr/">Gizlilik Politikası</a> · <a href="mailto:ilacvaktidestek@gmail.com">ilacvaktidestek@gmail.com</a>
+</footer>
+</body>
+</html>
