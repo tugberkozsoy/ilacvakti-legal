@@ -6,7 +6,7 @@ permalink: /privacy-en/
 
 # MedTime (İlaçVakti) — Privacy Policy
 
-**Last updated:** October 6, 2026
+**Last updated:** December 14, 2026
 
 MedTime (İlaçVakti) is a mobile application developed by Pharmacist **Mehmet Tuğberk Özsoy**, designed to help users track their medications. Your privacy is our top priority; this policy transparently explains what data is processed and how.
 
@@ -84,7 +84,7 @@ When you scan a barcode/QR code on a medication box or search for a medicine by 
 You can revoke permissions anytime via iOS *Settings &gt; MedTime*.
 
 ### 3.5 Apple Health (HealthKit) — Optional Sync
-Premium users can optionally turn on *Settings → Apple Health* sync. When on: (1) the **blood pressure, blood glucose and heart rate** measurements you enter in the app and the **insulin doses** you mark are **written** to Apple Health; (2) **blood pressure, blood glucose and heart rate** measurements that your monitor, glucose meter or other apps write to Apple Health are **read** into your measurement log in the app. This feature is **entirely optional** and **off by default**.
+Premium users can optionally turn on *Settings → Apple Health* sync. When on: (1) the **blood pressure, blood glucose, heart rate and body temperature** measurements you enter in the app, the **insulin doses** you mark and, if you turned on pill tracking, the **contraceptive pills** you take are **written** to Apple Health; (2) **blood pressure, blood glucose, heart rate and body temperature** measurements that your monitor, glucose meter, thermometer or other apps write to Apple Health are **read** into your measurement log in the app. This feature is **entirely optional** and **off by default**.
 
 - Read and write permissions are approved **separately** and explicitly through the iOS permission sheet; only the data types listed above are accessed (medication lists, steps, sleep etc. are **not read**).
 - Only measurements belonging to **your own profile** are written; family member profiles are never synced.

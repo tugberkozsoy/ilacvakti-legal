@@ -6,7 +6,7 @@ permalink: /privacy-de/
 
 # MedTime (İlaçVakti) — Datenschutzerklärung
 
-**Zuletzt aktualisiert:** 6. Oktober 2026
+**Zuletzt aktualisiert:** 14. Dezember 2026
 
 MedTime (İlaçVakti) ist eine mobile Anwendung, die von dem Apotheker **Mehmet Tuğberk Özsoy** entwickelt wurde und Nutzerinnen und Nutzer dabei unterstützt, ihre Medikamente im Blick zu behalten. Der Schutz Ihrer Privatsphäre hat für uns höchste Priorität; diese Erklärung legt transparent dar, welche Daten verarbeitet werden und auf welche Weise.
 
@@ -84,7 +84,7 @@ Wenn Sie einen Barcode/QR-Code auf einer Medikamentenschachtel scannen oder ein 
 Sie können erteilte Berechtigungen jederzeit über die iOS-*Einstellungen &gt; MedTime* widerrufen.
 
 ### 3.5 Apple Health (HealthKit) — Optionale Synchronisierung
-Premium-Nutzer können optional die Synchronisierung *Einstellungen → Apple Health* aktivieren. Wenn aktiv: (1) die in der App erfassten **Blutdruck-, Blutzucker- und Pulswerte** sowie die markierten **Insulindosen** werden in Apple Health **geschrieben**; (2) **Blutdruck-, Blutzucker- und Pulswerte**, die Ihr Messgerät, Blutzuckermessgerät oder andere Apps in Apple Health schreiben, werden in Ihr Messwert-Tagebuch in der App **gelesen**. Diese Funktion ist **völlig optional** und standardmäßig **deaktiviert**.
+Premium-Nutzer können optional die Synchronisierung *Einstellungen → Apple Health* aktivieren. Wenn aktiv: (1) die in der App erfassten **Blutdruck-, Blutzucker-, Puls- und Körpertemperaturwerte**, die markierten **Insulindosen** und, falls Sie die Pillen-Erinnerung nutzen, die eingenommene **Verhütungspille** werden in Apple Health **geschrieben**; (2) **Blutdruck-, Blutzucker-, Puls- und Körpertemperaturwerte**, die Ihr Messgerät, Blutzuckermessgerät, Thermometer oder andere Apps in Apple Health schreiben, werden in Ihr Messwert-Tagebuch in der App **gelesen**. Diese Funktion ist **völlig optional** und standardmäßig **deaktiviert**.
 
 - Lese- und Schreibberechtigungen werden über den iOS-Berechtigungsdialog **getrennt** und ausdrücklich erteilt; es wird nur auf die oben genannten Datentypen zugegriffen (Medikamentenlisten, Schritte, Schlaf usw. werden **nicht gelesen**).
 - Es werden nur Messwerte **Ihres eigenen Profils** geschrieben; Profile von Familienmitgliedern werden nie synchronisiert.

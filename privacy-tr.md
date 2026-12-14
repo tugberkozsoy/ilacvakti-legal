@@ -6,7 +6,7 @@ permalink: /privacy-tr/
 
 # İlaçVakti — Gizlilik Politikası
 
-**Son güncelleme:** 6 Ekim 2026
+**Son güncelleme:** 14 Aralık 2026
 
 İlaçVakti, Eczacı **Mehmet Tuğberk Özsoy** tarafından geliştirilen, kullanıcıların ilaç takibini kolaylaştıran bir mobil uygulamadır. Kullanıcılarımızın gizliliği temel önceliğimizdir; bu politika hangi verilerin nasıl işlendiğini şeffafça açıklar.
 
@@ -84,7 +84,7 @@ Sadece *"İlaç Ekle"* ekranında, ilaç kutusu üzerindeki barkod/QR kodları t
 İzinleri iOS *Ayarlar &gt; İlaçVakti* üzerinden istediğiniz zaman iptal edebilirsiniz.
 
 ### 3.5 Apple Health (HealthKit) — İsteğe Bağlı Senkron
-Premium kullanıcılar dilerse *Ayarlar → Apple Health* senkronunu açabilir. Açıkken: (1) uygulamada girdiğiniz **tansiyon, kan şekeri ve nabız** ölçümleri ile işaretlediğiniz **insülin dozları** Apple Sağlık'a **yazılır**; (2) tansiyon aletiniz, şeker ölçeriniz veya başka uygulamaların Apple Sağlık'a yazdığı **tansiyon, kan şekeri ve nabız** ölçümleri uygulamadaki ölçüm günlüğünüze **okunur**. Bu özellik **tamamen isteğe bağlıdır** ve varsayılan olarak **kapalıdır**.
+Premium kullanıcılar dilerse *Ayarlar → Apple Health* senkronunu açabilir. Açıkken: (1) uygulamada girdiğiniz **tansiyon, kan şekeri, nabız ve vücut sıcaklığı** ölçümleri, işaretlediğiniz **insülin dozları** ve doğum kontrol hapı takibini açtıysanız aldığınız **doğum kontrol hapı** Apple Sağlık'a **yazılır**; (2) tansiyon aletiniz, şeker ölçeriniz, termometreniz veya başka uygulamaların Apple Sağlık'a yazdığı **tansiyon, kan şekeri, nabız ve vücut sıcaklığı** ölçümleri uygulamadaki ölçüm günlüğünüze **okunur**. Bu özellik **tamamen isteğe bağlıdır** ve varsayılan olarak **kapalıdır**.
 
 - Okuma ve yazma izinleri iOS'un izin ekranıyla **ayrı ayrı** ve açıkça onaylanır; yalnız yukarıda sayılan veri türlerine erişilir (ilaç listesi, adım, uyku vb. **okunmaz**).
 - Yalnızca **kendi profilinize** ait ölçümler yazılır; aile üyesi profillerinin verileri yazılmaz.

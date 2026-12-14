@@ -6,7 +6,7 @@ permalink: /privacy-pt/
 
 # MedTime (İlaçVakti) — Política de Privacidade
 
-**Última atualização:** 6 de outubro de 2026
+**Última atualização:** 14 de dezembro de 2026
 
 O MedTime (İlaçVakti) é um aplicativo móvel desenvolvido pelo Farmacêutico **Mehmet Tuğberk Özsoy**, projetado para ajudar os usuários a controlar seus medicamentos. Sua privacidade é nossa prioridade máxima; esta política explica de forma transparente quais dados são tratados e como.
 
@@ -84,7 +84,7 @@ Ao escanear o código de barras/QR na caixa de um medicamento ou pesquisar um me
 Você pode revogar as permissões a qualquer momento em iOS *Ajustes &gt; MedTime*.
 
 ### 3.5 Apple Saúde (HealthKit) — Sincronização opcional
-Usuários Premium podem ativar a sincronização *Ajustes → Apple Saúde*. Quando ativa: (1) as medições de **pressão arterial, glicemia e pulso** inseridas no app e as **doses de insulina** que você marca são **gravadas** no Apple Saúde; (2) as medições de **pressão arterial, glicemia e pulso** que seu medidor, glicosímetro ou outros apps gravam no Apple Saúde são **lidas** no seu diário de medições do app. Este recurso é **totalmente opcional** e vem **desativado por padrão**.
+Usuários Premium podem ativar a sincronização *Ajustes → Apple Saúde*. Quando ativa: (1) as medições de **pressão arterial, glicemia, pulso e temperatura corporal** inseridas no app, as **doses de insulina** que você marca e, se você ativou o acompanhamento da pílula, a **pílula anticoncepcional** tomada são **gravadas** no Apple Saúde; (2) as medições de **pressão arterial, glicemia, pulso e temperatura corporal** que seu medidor, glicosímetro, termômetro ou outros apps gravam no Apple Saúde são **lidas** no seu diário de medições do app. Este recurso é **totalmente opcional** e vem **desativado por padrão**.
 
 - As permissões de leitura e escrita são aprovadas **separadamente** e de forma explícita pela tela de permissão do iOS; somente os tipos de dados acima são acessados (listas de medicamentos, passos, sono etc. **não são lidos**).
 - Apenas medições do **seu próprio perfil** são gravadas; perfis de familiares nunca são sincronizados.

@@ -6,7 +6,7 @@ permalink: /privacy-fr/
 
 # MedTime (İlaçVakti) — Politique de Confidentialité
 
-**Dernière mise à jour :** 6 octobre 2026
+**Dernière mise à jour :** 14 décembre 2026
 
 MedTime (İlaçVakti) est une application mobile développée par le Pharmacien **Mehmet Tuğberk Özsoy**, conçue pour aider les utilisateurs à suivre leurs médicaments. Votre vie privée est notre priorité absolue ; cette politique explique de manière transparente quelles données sont traitées et de quelle façon.
 
@@ -84,7 +84,7 @@ Lorsque vous scannez le code-barres/QR code d'une boîte de médicament ou que v
 Vous pouvez révoquer les autorisations à tout moment via iOS *Réglages &gt; MedTime*.
 
 ### 3.5 Apple Santé (HealthKit) — Synchronisation optionnelle
-Les utilisateurs Premium peuvent activer la synchronisation *Réglages → Apple Santé*. Lorsqu'elle est active : (1) les mesures de **tension artérielle, glycémie et pouls** saisies dans l'app et les **doses d'insuline** que vous cochez sont **écrites** dans Apple Santé ; (2) les mesures de **tension artérielle, glycémie et pouls** que votre tensiomètre, lecteur de glycémie ou d'autres apps écrivent dans Apple Santé sont **lues** dans votre carnet de mesures. Cette fonction est **entièrement optionnelle** et **désactivée par défaut**.
+Les utilisateurs Premium peuvent activer la synchronisation *Réglages → Apple Santé*. Lorsqu'elle est active : (1) les mesures de **tension artérielle, glycémie, pouls et température corporelle** saisies dans l'app, les **doses d'insuline** que vous cochez et, si vous suivez votre pilule, la **pilule contraceptive** prise sont **écrites** dans Apple Santé ; (2) les mesures de **tension artérielle, glycémie, pouls et température corporelle** que votre tensiomètre, lecteur de glycémie, thermomètre ou d'autres apps écrivent dans Apple Santé sont **lues** dans votre carnet de mesures. Cette fonction est **entièrement optionnelle** et **désactivée par défaut**.
 
 - Les autorisations de lecture et d'écriture sont accordées **séparément** et explicitement via l'écran d'autorisation iOS ; seuls les types de données indiqués sont concernés (listes de médicaments, pas, sommeil, etc. ne sont **pas lus**).
 - Seules les mesures de **votre propre profil** sont écrites ; les profils des membres de la famille ne sont jamais synchronisés.
