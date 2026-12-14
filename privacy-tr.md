@@ -59,6 +59,7 @@ iPhone'unuzda iCloud oturumu açıksa uygulama, verilerinizin bir yedeğini gün
 Bir yakınınızın ilaçlarını kendi telefonunuzdan takip edebilirsiniz. Paylaşım yalnız **iki tarafın açık işlemiyle** başlar: takip edecek kişi bir davet bağlantısı gönderir; takip edilecek kişi kendi telefonunda neyin paylaşılacağını görür ve **"Kabul et"e basar.**
 
 - **Paylaşılanlar:** paylaşılan profilin ilaç kartlarındaki bilgiler (ad, etken madde, doz, saatler, kullanım talimatı, ilaç notu gibi), alınan ya da geri alınan dozlar ve işaretleme zamanları, profil adı ve rengi, cihazın saat dilimi.
+- **Ateş ölçümleri (ayrı izinle):** takip edilen kişi ayrıca izin verirse (davet ekranında ya da paylaşılan profildeki ilk ateş kaydında sorulur) son 35 günün ateş ölçümleri ve ölçüm yeri de paylaşılır. Değerler şifreli alanlardadır; yeni ölçümde takip eden kişiye sessiz bildirim gider. İzin aynı "… dozlarını görüyor" satırından geri alınabilir; geri alınınca paylaşılmış ateş ölçümleri silinir.
 - **Paylaşılmayanlar:** İlaç Günlüğü (his/yan etki notları), tansiyon ve şeker ölçümleri, fotoğraflar, prospektüsler, diğer profiller.
 - Veriler Apple iCloud (CloudKit paylaşımı) üzerinden aktarılır ve **takip eden kişinin iCloud hesabında** saklanır; ilaç adları ve ilaç bilgileri uçtan uca şifreli alanlardadır. Bir doz belirlenen süre içinde işaretlenmezse takip eden kişiye bildirim gider; bu hesap onun cihazında yapılır.
 - **Geliştirici bu verilere erişemez**; veriler geliştiricinin sunucusundan geçmez.
