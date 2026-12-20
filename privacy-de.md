@@ -6,7 +6,7 @@ permalink: /privacy-de/
 
 # MedTime (İlaçVakti) — Datenschutzerklärung
 
-**Zuletzt aktualisiert:** 14. Dezember 2026
+**Zuletzt aktualisiert:** 20. Dezember 2026
 
 MedTime (İlaçVakti) ist eine mobile Anwendung, die von dem Apotheker **Mehmet Tuğberk Özsoy** entwickelt wurde und Nutzerinnen und Nutzer dabei unterstützt, ihre Medikamente im Blick zu behalten. Der Schutz Ihrer Privatsphäre hat für uns höchste Priorität; diese Erklärung legt transparent dar, welche Daten verarbeitet werden und auf welche Weise.
 
@@ -118,6 +118,8 @@ Zur Verbesserung der Stabilität der App werden über den Dienst **Sentry** anon
 - Benutzername, E-Mail-Adresse, IP-Adresse (`sendDefaultPii` deaktiviert)
 - Screenshots, persönliche Medikamentendaten, Gesundheitsdaten
 - Fotos oder Inhalte von Berichten
+
+**Anonyme Nutzungszahlen:** Zur Verbesserung der App zählt derselbe Dienst die Einrichtungsschritte, das Ergebnis des Premium-Bildschirms, ob 7 und 30 Tage nach der Einrichtung noch Dosen markiert werden, und welche Taste auf einigen Hinweisseiten gedrückt wird. Diese Einträge werden nicht mit Ihrer Identität verknüpft und enthalten keine Medikamentennamen, Dosen oder Gesundheitswerte.
 
 Die Sentry-Daten werden ausschließlich zur Verbesserung der App verwendet; **niemals** für Marketing- oder Werbezwecke. Die Sentry-Daten werden bis zu **90 Tage** lang aufbewahrt.
 
