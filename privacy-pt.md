@@ -6,7 +6,7 @@ permalink: /privacy-pt/
 
 # MedTime (İlaçVakti) — Política de Privacidade
 
-**Última atualização:** 20 de dezembro de 2026
+**Última atualização:** 23 de dezembro de 2026
 
 O MedTime (İlaçVakti) é um aplicativo móvel desenvolvido pelo Farmacêutico **Mehmet Tuğberk Özsoy**, projetado para ajudar os usuários a controlar seus medicamentos. Sua privacidade é nossa prioridade máxima; esta política explica de forma transparente quais dados são tratados e como.
 
@@ -119,7 +119,7 @@ Para melhorar a estabilidade do aplicativo, relatórios anônimos de falhas são
 - Capturas de tela, dados pessoais de medicamentos, dados de saúde
 - Fotos ou conteúdo de relatórios
 
-**Contagens de uso anônimas:** Para melhorar o aplicativo, o mesmo serviço conta as etapas de configuração, o resultado da tela Premium, se as doses continuam sendo marcadas 7 e 30 dias após a configuração e qual botão é tocado em algumas telas informativas. Esses registros não são vinculados à sua identidade e não contêm nomes de medicamentos, doses nem medições de saúde.
+**Contagens de uso anônimas:** Para melhorar o aplicativo, o mesmo serviço conta as etapas de configuração, o resultado da tela Premium, se as doses continuam sendo marcadas 7 e 30 dias após a configuração, qual botão é tocado em algumas telas informativas e a resposta predefinida que você escolher se perguntarmos uma única vez por que desativou a renovação do Premium (opcional). Esses registros não são vinculados à sua identidade e não contêm nomes de medicamentos, doses nem medições de saúde.
 
 Os dados do Sentry são usados exclusivamente para a melhoria do aplicativo; **nunca** para marketing ou publicidade. Os dados do Sentry são retidos por até **90 dias**.
 

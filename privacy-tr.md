@@ -6,7 +6,7 @@ permalink: /privacy-tr/
 
 # İlaçVakti — Gizlilik Politikası
 
-**Son güncelleme:** 20 Aralık 2026
+**Son güncelleme:** 23 Aralık 2026
 
 İlaçVakti, Eczacı **Mehmet Tuğberk Özsoy** tarafından geliştirilen, kullanıcıların ilaç takibini kolaylaştıran bir mobil uygulamadır. Kullanıcılarımızın gizliliği temel önceliğimizdir; bu politika hangi verilerin nasıl işlendiğini şeffafça açıklar.
 
@@ -119,7 +119,7 @@ Uygulamanın istikrarını artırmak için anonim çökme raporları **Sentry** 
 - Ekran görüntüsü, kişisel ilaç verileri, sağlık bilgileri
 - Fotoğraflar veya rapor içerikleri
 
-**Anonim kullanım sayıları:** Uygulamayı geliştirmek için kurulum adımları, Premium ekranının sonucu, kurulumdan 7 ve 30 gün sonra doz işaretlemenin sürüp sürmediği ve bazı bilgi ekranlarında hangi düğmeye basıldığı aynı servisle sayılır. Bu kayıtlar kimliğinizle ilişkilendirilmez; ilaç adı, doz ve sağlık ölçümü içermez.
+**Anonim kullanım sayıları:** Uygulamayı geliştirmek için kurulum adımları, Premium ekranının sonucu, kurulumdan 7 ve 30 gün sonra doz işaretlemenin sürüp sürmediği, bazı bilgi ekranlarında hangi düğmeye basıldığı ve Premium yenilemesini kapattıktan sonra sorulan tek soruya verdiğiniz hazır cevap (isteğe bağlı) aynı servisle sayılır. Bu kayıtlar kimliğinizle ilişkilendirilmez; ilaç adı, doz ve sağlık ölçümü içermez.
 
 Sentry verileri yalnızca uygulama iyileştirmesi için kullanılır; pazarlama veya reklam için **asla** kullanılmaz. Sentry verileri en fazla **90 gün** saklanır.
 
